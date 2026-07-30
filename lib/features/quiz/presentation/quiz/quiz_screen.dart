@@ -107,7 +107,7 @@ class _QuizScreenState extends State<QuizScreen> {
                 Container(
                   padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
                   decoration: BoxDecoration(
-                    color: AppColors.primary.withOpacity(0.1),
+                    color: AppColors.primary.withValues(alpha: 0.1),
                     borderRadius: BorderRadius.circular(8),
                   ),
                   child: Text(
@@ -219,18 +219,18 @@ class _OptionTile extends StatelessWidget {
 
     if (isAnswered) {
       if (isSelected && isCorrect) {
-        backgroundColor = AppColors.success.withOpacity(0.1);
+        backgroundColor = AppColors.success.withValues(alpha: 0.1);
         borderColor = AppColors.success;
         textColor = AppColors.success;
         leadingIcon = const Icon(Icons.check_circle, color: AppColors.success);
       } else if (isSelected && !isCorrect) {
-        backgroundColor = AppColors.error.withOpacity(0.1);
+        backgroundColor = AppColors.error.withValues(alpha: 0.1);
         borderColor = AppColors.error;
         textColor = AppColors.error;
         leadingIcon = const Icon(Icons.cancel, color: AppColors.error);
       } else if (isCorrect) {
-        backgroundColor = AppColors.success.withOpacity(0.05);
-        borderColor = AppColors.success.withOpacity(0.5);
+        backgroundColor = AppColors.success.withValues(alpha: 0.05);
+        borderColor = AppColors.success.withValues(alpha: 0.5);
         leadingIcon = const Icon(Icons.check_circle_outline, color: AppColors.success);
       }
     }

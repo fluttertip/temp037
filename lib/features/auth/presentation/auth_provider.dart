@@ -5,9 +5,9 @@ import '../data/auth_service.dart';
 class AuthProvider extends ChangeNotifier {
   final AuthService _authService = AuthService();
 
-  // Login state
-  final TextEditingController loginEmailController = TextEditingController();
-  final TextEditingController loginPasswordController = TextEditingController();
+  // Login state — pre-filled with test credentials for demo/recruiter access
+  final TextEditingController loginEmailController = TextEditingController(text: 'testeingemail@gmail.com');
+  final TextEditingController loginPasswordController = TextEditingController(text: 'HEkmFDlfhZVdjJ92');
   bool isLoginLoading = false;
   String? loginError;
 
